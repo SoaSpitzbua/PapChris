@@ -106,6 +106,126 @@
     }
 
 }
+
+/* Weihnachts-Startbildschirm auf Smartphones */
+
+@media (max-width: 768px) {
+
+    .weihnachts-intro {
+
+        min-height: 100vh;
+        min-height: 100svh;
+
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: center;
+
+        text-align: center;
+
+        width: 100%;
+    }
+
+}
+
+/* Drei weihnachtliche Geschenke */
+
+.christmas-gifts {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 18px;
+
+    margin: 35px auto 20px;
+
+    width: 100%;
+}
+
+.christmas-gift {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #18473d;
+
+    border: 2px solid #e9bf70;
+    border-radius: 18px;
+
+    box-shadow:
+        0 0 0 6px rgba(233,191,112,0.05),
+        0 10px 30px rgba(0,0,0,0.3);
+
+    animation: giftFloat 3s ease-in-out infinite;
+}
+
+/* Kleine Geschenke */
+
+.gift-small {
+    width: 75px;
+    height: 75px;
+
+    font-size: 2.3rem;
+}
+
+/* Großes Geschenk in der Mitte */
+
+.gift-large {
+    width: 100px;
+    height: 100px;
+
+    font-size: 3.2rem;
+
+    animation-delay: 0.5s;
+}
+
+/* Schwebanimation */
+
+@keyframes giftFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+}
+
+/* Anpassung für kleinere Handys */
+
+@media (max-width: 470px) {
+
+    .christmas-gifts {
+        gap: 12px;
+    }
+
+    .gift-small {
+        width: 65px;
+        height: 65px;
+        font-size: 2rem;
+    }
+
+    .gift-large {
+        width: 85px;
+        height: 85px;
+        font-size: 2.7rem;
+    }
+
+}
+
+/* Animation bei reduzierter Bewegung deaktivieren */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .christmas-gift {
+        animation: none;
+    }
+
+}
+
   </style>
 </head>
 
@@ -136,6 +256,24 @@
           Zeit für Freude · Zeit zum Genießen
       </p>
 
+	<!-- Weihnachtliche Geschenkdekoration -->
+
+		<div class="christmas-gifts" aria-hidden="true">
+
+			<div class="christmas-gift gift-small">
+				🎁
+			</div>
+
+			<div class="christmas-gift gift-large">
+				🎁
+			</div>
+
+			<div class="christmas-gift gift-small">
+				🎁
+			</div>
+
+		</div>
+	  
   </div>
 
 <div class="divider" aria-hidden="true">✦</div>
