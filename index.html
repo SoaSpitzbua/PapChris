@@ -192,17 +192,20 @@
             Viel Spaß damit! ⚽❤️
 
         </p>
-		
-		<div class="spotify-musik">
-
-			<div id="spotify-player"></div>
-
 		</div>
 
     </div>
 
 </section>
-  
+  <!-- Spotify-Player außerhalb der Geschenkkachel -->
+
+<div class="spotify-musik">
+
+    <p>🎵 Weihnachtsmusik</p>
+
+    <div id="spotify-player"></div>
+
+</div>
   
   <footer><span class="star">✦</span> Von Herzen frohe Weihnachten und ein großartiges Jahr 2027! <span class="star">✦</span></footer>
 </main>
@@ -283,11 +286,11 @@ button.addEventListener('click', () => {
 
         // Animation starten
 
-        //reveal.classList.remove('gift-reveal');
+        reveal.classList.remove('gift-reveal');
 
-        //void reveal.offsetWidth;
+        void reveal.offsetWidth;
 
-        //reveal.classList.add('gift-reveal');
+        reveal.classList.add('gift-reveal');
 
         button.textContent = '🎁 Überraschung schließen';
         button.setAttribute('aria-expanded', 'true');
