@@ -84,17 +84,61 @@
 			animation: none;
 		}
 	}
-	
+
+/* Weihnachts-Startbildschirm auf Smartphones */
+
+@media (max-width: 768px) {
+
+    .weihnachts-intro {
+
+        min-height: 100vh;
+        min-height: 100svh;
+
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: center;
+
+        text-align: center;
+
+        width: 100%;
+    }
+
+}
   </style>
 </head>
 
 <body>
 <div class="snow" aria-hidden="true"></div>
+	
 <main class="page">
-  <p class="topline">Ein ganz besonderer Weihnachtsgruß</p>
-  <div class="ornament" aria-hidden="true">🎄</div>
-  <h1>Frohe<br>Weihnachten<br>Papa!</h1>
-  <p class="sub">Zeit für Freude · Zeit zum Genießen</p>
+
+  <!-- Startbildschirm der Weihnachtskarte -->
+
+  <div class="weihnachts-intro">
+
+      <p class="topline">
+          Ein ganz besonderer Weihnachtsgruß
+      </p>
+
+      <div class="ornament" aria-hidden="true">
+          🎄
+      </div>
+
+      <h1>
+          Frohe<br>
+          Weihnachten<br>
+          Papa!
+      </h1>
+
+      <p class="sub">
+          Zeit für Freude · Zeit zum Genießen
+      </p>
+
+  </div>
+
+  <!-- Persönlicher Weihnachtsgruß -->
 
   <section class="card" aria-label="Weihnachtsgruß">
     <p class="greeting">Zu Weihnachten wünsche ich dir viele schöne Momente, Zeit zum Durchatmen und ein neues Jahr voller Glück, Gesundheit und unvergesslicher Erlebnisse.<br><br>Und weil die schönsten Geschenke die sind, auf die man sich so richtig freuen kann, habe ich mir für dich <strong>etwas Besonderes</strong> überlegt. 🎁</p>
